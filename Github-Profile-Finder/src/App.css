@@ -1,0 +1,42 @@
+*{
+  font-family: Calibri, sans-serif;
+}
+.github-profile-finder-container{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  height: 100vh;
+  margin-top: 80px;
+}
+
+
+.github-profile-search{
+  display: flex;
+  gap: 10px;
+  margin-bottom: 50px;
+  margin-top: 20px;
+  
+}
+.github-profile-search input{
+  padding: 7.5px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  
+
+}
+.github-profile-search input:focus{
+  border: 1.5px solid #007bff;
+  outline: none;
+}
+
+
+.github-profile-search button{
+  padding: 7.5px 15px;
+  background-color: #007bff;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
